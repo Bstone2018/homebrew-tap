@@ -1,11 +1,14 @@
 cask "bstone-finder" do
-  version "1.3"
-  sha256 "9defcd8ea3c645aba5cd219ad16f21adcd71fc3849691ef0316c8f4427e82f15"
+  version "2.4"
+  sha256 "0a03dab4781e32a579f7c2cbf85d30aecd5e842a3c5ece9005508763ee163c6d"
 
-  url "https://github.com/Bstone2018/bstone-finder/releases/download/v#{version}/Bstone.Solutions.-.Finder.#{version}.dmg"
-  name "Bstone Solutions - Finder"
-  desc "macOS file browser by Bstone Solutions"
+  url "https://github.com/Bstone2018/bstone-finder/releases/download/v#{version}/Bstone-Dashboard-#{version}-2026-12-24.dmg"
+  name "Bstone Dashboard"
+  desc "File browser and tagger by Bstone Solutions"
   homepage "https://github.com/Bstone2018/bstone-finder"
 
-  app "Bstone Solutions - Finder.app"
+  depends_on arch: :arm64
+  depends_on macos: :tahoe
+
+  app "Bstone Dashboard.app"
 end
